@@ -1,0 +1,101 @@
+### Project Proposal: SaluLink Medical Aid User App
+
+#### Project Overview
+The SaluLink Medical Aid User App aims to provide users with comprehensive information about medical aid plans, including Designated Service Providers (DSPs), Prescribed Minimum Benefits (PMBs), and plan comparisons. The app will also feature an AI-powered chatbot to facilitate interactive queries, enhancing user engagement and support.
+
+---
+
+### Key Features
+
+1. **Educational Resources**
+   - **DSP Information**: 
+     - Detailed descriptions of what DSPs are and their importance in medical aid.
+     - A searchable directory of DSPs, including contact information and services offered.
+     - User testimonials and ratings for DSPs to help users make informed choices.
+
+   - **PMB Education**:
+     - Clear explanations of PMBs, including what conditions and treatments are covered.
+     - Interactive infographics and videos to illustrate PMB benefits.
+     - FAQs section addressing common queries about PMBs.
+
+   - **Plan Comparisons**:
+     - A user-friendly comparison tool that allows users to compare different medical aid plans side-by-side.
+     - Filters for specific needs (e.g., family size, budget, specific medical needs).
+     - Visual aids (charts, graphs) to help users understand differences in coverage, costs, and benefits.
+
+2. **AI-Powered Chatbot**
+   - **Interactive Queries**:
+     - 24/7 availability to answer user questions about medical aid plans, DSPs, and PMBs.
+     - Natural language processing capabilities to understand and respond to user inquiries effectively.
+     - Ability to guide users through the app, helping them find information quickly.
+
+   - **Personalized Recommendations**:
+     - The chatbot can analyze user inputs (e.g., health needs, budget) to suggest suitable medical aid plans.
+     - Integration with user profiles to provide tailored advice based on individual circumstances.
+
+3. **User Account Management**
+   - Secure user accounts for personalized experiences.
+   - Users can save their favorite plans, DSPs, and educational resources for easy access.
+   - Option to set reminders for plan renewals and updates on medical aid changes.
+
+4. **Community and Support**
+   - A forum for users to share experiences, ask questions, and provide support to one another.
+   - Access to customer support through chat or email for more complex queries.
+
+5. **Notifications and Updates**
+   - Push notifications for important updates regarding medical aid plans, changes in PMBs, and new DSPs.
+   - Alerts for upcoming deadlines related to plan renewals or changes.
+
+---
+
+### Technical Requirements
+
+- **Platform**: iOS and Android
+- **Technology Stack**:
+  - Frontend: React Native or Flutter for cross-platform compatibility.
+  - Backend: Node.js with Express for server-side logic.
+  - Database: MongoDB or Firebase for user data and educational resources.
+  - AI Chatbot: Integration with a chatbot framework (e.g., Dialogflow, Microsoft Bot Framework).
+- **Security**: Implementation of secure authentication methods (OAuth, JWT) and data encryption.
+
+---
+
+### Project Timeline
+
+1. **Phase 1: Research and Planning (1 Month)**
+   - Market research and user surveys to identify needs.
+   - Define technical specifications and project scope.
+
+2. **Phase 2: Design (1 Month)**
+   - UI/UX design for the app interface.
+   - Prototyping and user testing for feedback.
+
+3. **Phase 3: Development (3 Months)**
+   - Frontend and backend development.
+   - Integration of the AI chatbot and educational resources.
+
+4. **Phase 4: Testing (1 Month)**
+   - Comprehensive testing (unit, integration, user acceptance).
+   - Bug fixing and performance optimization.
+
+5. **Phase 5: Launch (1 Month)**
+   - Deployment to app stores.
+   - Marketing and user onboarding strategies.
+
+6. **Phase 6: Post-Launch Support (Ongoing)**
+   - Regular updates based on user feedback.
+   - Continuous improvement of chatbot capabilities.
+
+---
+
+### Budget Estimate
+
+- **Development Costs**: $XX,XXX
+- **Marketing and Launch**: $XX,XXX
+- **Maintenance and Support**: $X,XXX/month
+
+---
+
+### Conclusion
+
+The SaluLink Medical Aid User App will empower users with the knowledge and tools they need to navigate their medical aid options effectively. By combining educational resources with an interactive AI chatbot, the app will enhance user experience and support informed decision-making in healthcare.

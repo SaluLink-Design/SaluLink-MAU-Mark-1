@@ -1,0 +1,82 @@
+### Project Proposal: SaluLink Medical Aid User App
+
+#### Project Overview
+The SaluLink Medical Aid User App aims to provide users with comprehensive information about medical aid options, including Designated Service Providers (DSPs), Prescribed Minimum Benefits (PMBs), and plan comparisons. The app will also feature an AI-powered chatbot to facilitate interactive queries, enhancing user engagement and support.
+
+#### Objectives
+1. **Educate Users**: Provide clear and accessible information about DSPs, PMBs, and various medical aid plans.
+2. **Interactive Experience**: Implement an AI-powered chatbot to answer user queries in real-time.
+3. **Plan Comparison Tool**: Allow users to compare different medical aid plans based on their needs and preferences.
+
+#### Key Features
+
+1. **Educational Resources**
+   - **DSP Information**: 
+     - Detailed descriptions of what DSPs are and their importance in medical aid.
+     - A list of approved DSPs with contact information and services offered.
+   - **PMB Guidelines**: 
+     - Explanation of PMBs, including what conditions and treatments are covered.
+     - FAQs about PMB eligibility and claims processes.
+   - **Plan Comparisons**: 
+     - A user-friendly interface to compare different medical aid plans based on contributions, benefits, and coverage.
+     - Visual aids (charts, graphs) to help users understand differences between plans.
+
+2. **AI-Powered Chatbot**
+   - **Interactive Queries**: 
+     - Users can ask questions about DSPs, PMBs, and plan details.
+     - The chatbot will provide instant responses and guide users to relevant resources.
+   - **Personalized Recommendations**: 
+     - Based on user input (age, health conditions, family size), the chatbot can suggest suitable medical aid plans.
+   - **24/7 Availability**: 
+     - The chatbot will be available around the clock to assist users at any time.
+
+3. **User-Friendly Interface**
+   - **Intuitive Navigation**: 
+     - Easy-to-use layout with clear categories for DSPs, PMBs, and plan comparisons.
+   - **Search Functionality**: 
+     - Users can quickly find specific information using a search bar.
+   - **Bookmarking and Favorites**: 
+     - Users can save important articles or plans for quick access later.
+
+4. **Feedback and Support**
+   - **User Feedback System**: 
+     - Users can provide feedback on the app’s content and functionality.
+   - **Support Contact**: 
+     - Easy access to customer support for more complex queries that the chatbot cannot handle.
+
+#### Technical Requirements
+- **Platform**: iOS and Android
+- **Technology Stack**:
+  - Frontend: React Native or Flutter for cross-platform compatibility.
+  - Backend: Node.js with Express for API development.
+  - Database: MongoDB or Firebase for storing user data and educational content.
+  - AI Chatbot: Integration with a chatbot framework (e.g., Dialogflow, Microsoft Bot Framework).
+  
+#### Development Timeline
+1. **Phase 1: Research and Planning (1 Month)**
+   - Gather requirements and conduct user research.
+   - Define the scope and features of the app.
+
+2. **Phase 2: Design (1 Month)**
+   - Create wireframes and prototypes.
+   - User testing for design feedback.
+
+3. **Phase 3: Development (3 Months)**
+   - Develop the frontend and backend components.
+   - Integrate the AI chatbot.
+
+4. **Phase 4: Testing (1 Month)**
+   - Conduct thorough testing (unit, integration, and user acceptance testing).
+   - Fix bugs and optimize performance.
+
+5. **Phase 5: Launch (1 Month)**
+   - Deploy the app on app stores.
+   - Implement a marketing strategy to promote the app.
+
+#### Budget Estimate
+- **Development Costs**: $XX,XXX (based on team size and duration)
+- **Marketing Costs**: $X,XXX
+- **Maintenance Costs**: $X,XXX annually
+
+#### Conclusion
+The SaluLink Medical Aid User App will empower users with the knowledge they need to make informed decisions about their medical aid options. By combining educational resources with an interactive AI chatbot, the app will enhance user experience and support, ultimately leading to better health management.

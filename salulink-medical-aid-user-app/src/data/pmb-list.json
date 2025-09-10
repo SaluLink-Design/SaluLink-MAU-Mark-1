@@ -1,0 +1,77 @@
+### Project Proposal: SaluLink Medical Aid User App
+
+#### Project Overview
+The SaluLink Medical Aid User App aims to empower users with comprehensive knowledge about their medical aid options, including Designated Service Providers (DSPs), Prescribed Minimum Benefits (PMBs), and plan comparisons. The app will also feature an AI-powered chatbot to provide users with interactive support and answers to their queries.
+
+#### Key Features
+
+1. **Educational Resources**
+   - **DSP Information**: A dedicated section explaining what Designated Service Providers are, their importance, and how to find them. This will include:
+     - A list of DSPs by region.
+     - Benefits of using DSPs.
+     - How to access services through DSPs.
+
+   - **PMB Education**: A comprehensive guide on Prescribed Minimum Benefits, including:
+     - Definition and significance of PMBs.
+     - List of conditions covered under PMBs.
+     - How to access PMB services.
+
+   - **Plan Comparisons**: An interactive tool that allows users to compare different medical aid plans based on:
+     - Monthly contributions.
+     - Coverage details (hospitalization, day-to-day benefits, etc.).
+     - Additional features (e.g., maternity benefits, chronic disease management).
+
+2. **AI-Powered Chatbot**
+   - **Interactive Queries**: Users can ask questions related to their medical aid, and the chatbot will provide instant responses. Key functionalities include:
+     - Answering FAQs about DSPs, PMBs, and plan features.
+     - Guiding users through the process of selecting a plan based on their needs.
+     - Providing personalized recommendations based on user input.
+
+3. **User-Friendly Interface**
+   - **Intuitive Navigation**: A clean and simple design that allows users to easily access information and features.
+   - **Search Functionality**: Users can quickly find specific information using a search bar.
+
+4. **Notifications and Updates**
+   - **Alerts for Changes**: Users will receive notifications about changes in their medical aid plans, new DSPs, or updates to PMB regulations.
+   - **Reminders for Important Dates**: Such as renewal dates or deadlines for plan changes.
+
+5. **Feedback and Support**
+   - **User Feedback Mechanism**: Users can provide feedback on the app's features and content, helping to improve the user experience.
+   - **Support Contact**: Easy access to customer support for more complex queries that the chatbot cannot handle.
+
+#### Technical Requirements
+- **Platform**: The app will be developed for both iOS and Android platforms.
+- **Technology Stack**:
+  - Frontend: React Native or Flutter for cross-platform compatibility.
+  - Backend: Node.js with Express for server-side logic.
+  - Database: MongoDB or Firebase for storing user data and educational content.
+  - AI Chatbot: Integration with a natural language processing (NLP) service like Dialogflow or IBM Watson.
+
+#### Timeline
+- **Phase 1: Research and Planning (1 Month)**
+  - Conduct user research to understand needs and preferences.
+  - Define technical specifications and project scope.
+
+- **Phase 2: Design (1 Month)**
+  - Create wireframes and prototypes for the app interface.
+  - Design educational content and chatbot conversation flows.
+
+- **Phase 3: Development (3 Months)**
+  - Develop the app's frontend and backend.
+  - Integrate the AI chatbot and educational resources.
+
+- **Phase 4: Testing (1 Month)**
+  - Conduct user testing to gather feedback and identify bugs.
+  - Make necessary adjustments based on user feedback.
+
+- **Phase 5: Launch (1 Month)**
+  - Launch the app on app stores.
+  - Implement a marketing strategy to promote the app.
+
+#### Budget Estimate
+- **Development Costs**: Estimated based on team size and duration.
+- **Marketing Costs**: For promoting the app post-launch.
+- **Maintenance Costs**: Ongoing support and updates.
+
+#### Conclusion
+The SaluLink Medical Aid User App will serve as a vital resource for users seeking to understand their medical aid options better. By combining educational content with an AI-powered chatbot, the app will enhance user engagement and satisfaction, ultimately leading to more informed healthcare decisions.
